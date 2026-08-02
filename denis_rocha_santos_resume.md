@@ -1,7 +1,7 @@
 # Denis Rocha dos Santos
 **Senior Software Architect | .NET Enterprise Specialist**  
 Guarulhos, SP, Brazil | +55 11 95794-9395 | denisvyiser@hotmail.com  
-[GitHub Profile](https://github.com/denisvyiser) | [LinkedIn Profile](https://github.com/denisvyiser) *(Placeholder)*
+GitHub: [https://github.com/denisvyiser](https://github.com/denisvyiser) | LinkedIn: [https://www.linkedin.com/in/denis-rocha-83764424](https://www.linkedin.com/in/denis-rocha-83764424)
 
 ---
 
@@ -27,7 +27,8 @@ Highly accomplished **Software Architect and .NET Specialist** with over 13 year
 *   **Architectural Strategy:** Define enterprise development standards and architecture governance utilizing Spec-Driven Design practices.
 *   **Fintech Innovation:** Architected and implemented a comprehensive simulation engine replicating the entire **SPI Bacen (Pix)** ecosystem to streamline the onboarding and compliance testing of financial institutions.
 *   **AI & Quality Engineering:** Designed and deployed specialized AI Agents and Skills focused on automated code validation, security scanning, performance auditing, and architectural documentation.
-
+</br>
+</br>
 ### **Ambev** | *Senior .NET Specialist*
 *June 2025 – June 2026*
 *   **Observability Infrastructure:** Engineered a reusable enterprise telemetry library to standardize distributed tracing instrumentation across services using Datadog.
@@ -53,7 +54,8 @@ Highly accomplished **Software Architect and .NET Specialist** with over 13 year
 *   **Regulatory Systems:** Developed the core engine processing judicial enforcement and financial asset freezing orders transmitted directly by Bacen.
 *   **Crypto & Cards Infrastructure:** Built integration APIs for cryptocurrency trading via Mercado Bitcoin and engineered card issuance services with AES-encrypted data security.
 *   **DevOps & Middleware:** Directed cloud deployment processes by constructing Kubernetes manifests, structuring GitLab CI/CD pipelines for AWS, and maintaining core Java-based payment gateways.
-
+</br>
+</br>
 ### **CellereIT** | *Software Architect*
 *March 2020 – September 2020*
 *   **Cloud Migration:** Successfully containerized and migrated business-critical workflow applications for a major telecom operator (Oi) onto Azure Kubernetes Service (AKS).
