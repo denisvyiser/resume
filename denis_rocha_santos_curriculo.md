@@ -23,7 +23,7 @@ Arquiteto de Software e Especialista .NET altamente qualificado, com mais de 13 
 ## Experiência Profissional
 
 ### **Evertec** | *Arquiteto de Software (.NET)*
-*Junho de 2025 – Presente*
+*Junho de 2026 – Presente*
 *   **Estratégia Arquitetural:** Definição de padrões de desenvolvimento corporativo e governança de arquitetura aplicando práticas de Spec-Driven Design.
 *   **Inovação em Fintech:** Arquitetura e implementação de um motor completo de simulação replicando todo o ecossistema do **SPI Bacen (Pix)** para otimizar a homologação e testes de conformidade de instituições financeiras.
 *   **IA e Engenharia de Qualidade:** Criação e implantação de Agentes e Skills de IA especializados, focados na validação automatizada de código, varredura de segurança, auditoria de performance e documentação arquitetural.
