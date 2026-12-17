@@ -23,7 +23,7 @@ Highly accomplished **Software Architect and .NET Specialist** with over 13 year
 ## Professional Experience
 
 ### **Evertec** | *Software Architect (.NET)*
-*June 2025 – Present*
+*June 2026 – Present*
 *   **Architectural Strategy:** Define enterprise development standards and architecture governance utilizing Spec-Driven Design practices.
 *   **Fintech Innovation:** Architected and implemented a comprehensive simulation engine replicating the entire **SPI Bacen (Pix)** ecosystem to streamline the onboarding and compliance testing of financial institutions.
 *   **AI & Quality Engineering:** Designed and deployed specialized AI Agents and Skills focused on automated code validation, security scanning, performance auditing, and architectural documentation.
